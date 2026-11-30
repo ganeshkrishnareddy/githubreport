@@ -72,6 +72,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-11-27 | [Event Sourcing — store what happened, not just what is](logs/2026-11-27.md) |
 | 2026-11-28 | [Connection Pooling — stop paying the handshake tax on every request](logs/2026-11-28.md) |
 | 2026-11-29 | [Distributed Tracing — follow one request across every service](logs/2026-11-29.md) |
+| 2026-11-30 | [Retrieval-Augmented Generation (RAG) — give your LLM an open-book exam](logs/2026-11-30.md) |
 ## 🤝 Contributing
 
 Found a mistake or want to suggest a topic? Open an issue or a pull request — all welcome.
