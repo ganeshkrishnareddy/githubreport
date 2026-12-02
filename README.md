@@ -74,6 +74,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-11-29 | [Distributed Tracing — follow one request across every service](logs/2026-11-29.md) |
 | 2026-11-30 | [Retrieval-Augmented Generation (RAG) — give your LLM an open-book exam](logs/2026-11-30.md) |
 | 2026-12-01 | [Zero Trust Architecture — never trust, always verify](logs/2026-12-01.md) |
+| 2026-12-02 | [Chaos Engineering — break things on purpose to prove they survive](logs/2026-12-02.md) |
 ## 🤝 Contributing
 
 Found a mistake or want to suggest a topic? Open an issue or a pull request — all welcome.
