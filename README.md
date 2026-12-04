@@ -76,6 +76,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-01 | [Zero Trust Architecture — never trust, always verify](logs/2026-12-01.md) |
 | 2026-12-02 | [Chaos Engineering — break things on purpose to prove they survive](logs/2026-12-02.md) |
 | 2026-12-03 | [The Saga Pattern — distributed transactions without the lock-in](logs/2026-12-03.md) |
+| 2026-12-04 | [eBPF — run safe programs inside the Linux kernel](logs/2026-12-04.md) |
 ## 🤝 Contributing
 
 Found a mistake or want to suggest a topic? Open an issue or a pull request — all welcome.
