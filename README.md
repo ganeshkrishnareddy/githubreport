@@ -79,6 +79,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-04 | [eBPF — run safe programs inside the Linux kernel](logs/2026-12-04.md) |
 | 2026-12-05 | [Feature Flags — ship code without releasing it](logs/2026-12-05.md) |
 | 2026-12-06 | [Content Security Policy (CSP) — your browser's allowlist against XSS](logs/2026-12-06.md) |
+| 2026-12-07 | [GitHub Actions — automate your repo, for free](logs/2026-12-07.md) |
 ## 🤝 Contributing
 
 Found a mistake or want to suggest a topic? Open an issue or a pull request — all welcome.
