@@ -81,6 +81,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-06 | [Content Security Policy (CSP) — your browser's allowlist against XSS](logs/2026-12-06.md) |
 | 2026-12-07 | [GitHub Actions — automate your repo, for free](logs/2026-12-07.md) |
 | 2026-12-08 | [The Testing Pyramid — where to spend your testing effort](logs/2026-12-08.md) |
+| 2026-12-09 | [The Outbox Pattern — reliable events without distributed transactions](logs/2026-12-09.md) |
 
 ## 🤝 Contributing
 
