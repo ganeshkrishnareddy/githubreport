@@ -83,6 +83,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-08 | [The Testing Pyramid — where to spend your testing effort](logs/2026-12-08.md) |
 | 2026-12-09 | [The Outbox Pattern — reliable events without distributed transactions](logs/2026-12-09.md) |
 | 2026-12-10 | [The Strangler Fig Pattern — replace the legacy system without the big-bang rewrite](logs/2026-12-10.md) |
+| 2026-12-11 | [Idempotency Keys — retry a payment without charging twice](logs/2026-12-11.md) |
 
 ## 🤝 Contributing
 
