@@ -87,6 +87,8 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-12 | [Model Quantization — run big LLMs on small hardware](logs/2026-12-12.md) |
 | 2026-12-14 | [The TLS Handshake — how HTTPS agrees on a secret in public](logs/2026-12-14.md) |
 
+| 2026-12-15 | [Password Hashing with Argon2id — make every guess expensive](logs/2026-12-15.md) |
+
 ## 🤝 Contributing
 
 Found a mistake or want to suggest a topic? Open an issue or a pull request — all welcome.
