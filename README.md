@@ -89,6 +89,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 
 | 2026-12-15 | [Password Hashing with Argon2id — make every guess expensive](logs/2026-12-15.md) |
 | 2026-12-16 | [HTTP Caching — fresh, stale, and the 304 shortcut](logs/2026-12-16.md) |
+| 2026-12-17 | [Write-Ahead Logging (WAL) — write the diary before you change the data](logs/2026-12-17.md) |
 
 ## 🤝 Contributing
 
