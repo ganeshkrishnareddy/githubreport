@@ -92,6 +92,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-17 | [Write-Ahead Logging (WAL) — write the diary before you change the data](logs/2026-12-17.md) |
 | 2026-12-18 | [Raft Consensus — how a cluster agrees on one leader](logs/2026-12-18.md) |
 | 2026-12-19 | [ReDoS — when one regex pins your CPU](logs/2026-12-19.md) |
+| 2026-12-20 | [Bloom Filters — "definitely not" in a few bits per item](logs/2026-12-20.md) |
 
 ## 🤝 Contributing
 
