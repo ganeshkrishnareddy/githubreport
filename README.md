@@ -94,6 +94,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-19 | [ReDoS — when one regex pins your CPU](logs/2026-12-19.md) |
 | 2026-12-20 | [Bloom Filters — "definitely not" in a few bits per item](logs/2026-12-20.md) |
 | 2026-12-21 | [Service Workers — a programmable proxy for offline-first web apps](logs/2026-12-21.md) |
+| 2026-12-23 | [Merkle Trees — one root hash that commits to a whole list](logs/2026-12-23.md) |
 
 ## 🤝 Contributing
 
