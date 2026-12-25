@@ -96,6 +96,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-21 | [Service Workers — a programmable proxy for offline-first web apps](logs/2026-12-21.md) |
 | 2026-12-23 | [Merkle Trees — one root hash that commits to a whole list](logs/2026-12-23.md) |
 | 2026-12-24 | [Unicode Normalization — why "é" can be two different strings](logs/2026-12-24.md) |
+| 2026-12-25 | [The N+1 Query Problem — one query for the list, then one per row](logs/2026-12-25.md) |
 
 ## 🤝 Contributing
 
