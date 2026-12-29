@@ -99,6 +99,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-25 | [The N+1 Query Problem — one query for the list, then one per row](logs/2026-12-25.md) |
 | 2026-12-26 | [Cache Stampede — when a hot key expires and everyone misses at once](logs/2026-12-26.md) |
 | 2026-12-27 | [Floating Point — why 0.1 + 0.2 is not 0.3](logs/2026-12-27.md) |
+| 2026-12-29 | [Property-Based Testing: let the test invent the edge cases](logs/2026-12-29.md) |
 
 ## 🤝 Contributing
 
