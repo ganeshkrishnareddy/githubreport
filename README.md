@@ -100,6 +100,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-26 | [Cache Stampede — when a hot key expires and everyone misses at once](logs/2026-12-26.md) |
 | 2026-12-27 | [Floating Point — why 0.1 + 0.2 is not 0.3](logs/2026-12-27.md) |
 | 2026-12-29 | [Property-Based Testing: let the test invent the edge cases](logs/2026-12-29.md) |
+| 2026-12-30 | [Deadlocks — when everyone waits for everyone else](logs/2026-12-30.md) |
 
 ## 🤝 Contributing
 
