@@ -102,6 +102,7 @@ Every day, a new entry is added under `logs/` in the format `YYYY-MM-DD.md`. Eac
 | 2026-12-29 | [Property-Based Testing: let the test invent the edge cases](logs/2026-12-29.md) |
 | 2026-12-30 | [Deadlocks — when everyone waits for everyone else](logs/2026-12-30.md) |
 | 2027-01-01 | [Vector Clocks — telling a conflict from an overwrite](logs/2027-01-01.md) |
+| 2027-01-02 | [MVCC — readers never block writers](logs/2027-01-02.md) |
 
 ## 🤝 Contributing
 
